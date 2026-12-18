@@ -104,7 +104,7 @@ We always look to work with motivated prospective (undergraduate and graduate) s
   
 ## Updates
 
-<b>12/2026</b> - One paper accepted by ICLR 2027. <br>
+<b>12/2026</b> - One paper with collaborators accepted by ICLR 2027. <br>
 <b>12/2026</b> - Four papers accepted by AAAI 2027. <br>
 <b>11/2026</b> - One paper accepted by IEEE RA-L. <br>
 <b>04/2026</b> - Dr. Yu gave a keynote talk, "Mastering the Physical World: Advancing Vision, Learning, and Control in Embodied AI", at the 2026 China Humanoid Robot Ecology Conference and Expo in Shanghai, China. <br>
