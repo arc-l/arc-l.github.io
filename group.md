@@ -96,9 +96,9 @@ Shuai D. Han (Ph.D. in Computer Science, 2021, now at Amazon Robotics)
 
 ### MS 
 
-Sam Tso (MS in Computer Science, 2024)
-Tanay Punjabi (MS in Computer Science, 2023)   
-Wei Tang (MS in Computer Science, 2020)
+Sam Tso (MS in Computer Science, 2024) <br>
+Tanay Punjabi (MS in Computer Science, 2023) <br>  
+Wei Tang (MS in Computer Science, 2020) <br>
 Justin Yu (Undergraduate/MS Researcher, 2023-2024)  
 
 ### Undergraduates 
