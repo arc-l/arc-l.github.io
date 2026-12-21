@@ -65,8 +65,8 @@ Xiyu Ke (MS in Electrical and Computer Engineering, 2025-)
 
 ### Undergraduates 
 
-Sahil Meka
-Zilian Yuan
+Sahil Meka 
+Zilian Yuan 
 Dingding Shen (Fall Intern from USTC, 2026)  
 Hechen Zhang 
 
