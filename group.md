@@ -46,7 +46,7 @@
       {% include image.html url="/assets/images/we.png" description="Yifei Kou, Ph.D. Student" %}  
     </td>
     <td style="border: none!important;">
-      {% include image.html url="/assets/images/we.png" description="Xiaopeng Zhang, Ph.D. Student" %}  
+      {% include image.html url="/assets/images/xiaopen.png" description="Xiaopeng Zhang, Ph.D. Student" link="https://xpengzxp.github.io/" %}  
     </td>
   </tr>
   <tr style="border: none!important;">
