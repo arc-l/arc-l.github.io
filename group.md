@@ -27,7 +27,7 @@
 <table border="0"  style="border: none!important;">
   <tr style="border: none!important;">
     <td style="border: none!important;">
-      {% include image.html url="/assets/images/kowndi.png" description="Kowndinya Boyalakuntla, Ph.D. Student" link="https://kowndinya2000.github.io/" %}  
+      {% include image.html url="/assets/images/duo.png" description="Duo Zhang, Ph.D. Candidate" linke="https://duozhangrobotics.github.io/" %}  
     </td>
     <td style="border: none!important;">
       {% include image.html url="/assets/images/junshan_huang.png" description="Junshan Huang, Ph.D. Student" link="https://junshanhuang.com/" %}
@@ -43,19 +43,30 @@
   </tr>
   <tr style="border: none!important;">
     <td style="border: none!important;">
-      {% include image.html url="/assets/images/duo.png" description="Duo Zhang, Ph.D. Student" %}  
+      {% include image.html url="/assets/images/we.png" description="Yifei Kou, Ph.D. Student" %}  
     </td>
-    <td style="border: none!important;">&nbsp;</td>
+    <td style="border: none!important;">
+      {% include image.html url="/assets/images/we.png" description="Xiaopeng Zhang, Ph.D. Student" %}  
+    </td>
+  </tr>
+  <tr style="border: none!important;">
+    <td style="border: none!important;">
+      {% include image.html url="/assets/images/we.png" description="Yike Pan, Ph.D. Student" %}  
+    </td>
+    <td style="border: none!important;">
+      &nbsp;
+    </td>
   </tr>
 </table>
 
 ### MS Students 
 
-Sam Tso (MS Researcher, 2024-)   
+Xiyu Ke (MS in Electrical and Computer Engineering, 2025-)
 
 ### Undergraduates 
 
-Eric He (Caltech, Undergraduate Researcher, 2024-)   
+Zilian Yuan
+Dingding Shen (Fall Intern from USTC, 2026)  
 
 ### Our Robotic Lab Members!
 
@@ -83,12 +94,18 @@ Shuai D. Han (Ph.D. in Computer Science, 2021, now at Amazon Robotics)
 
 ### MS 
 
+Sam Tso (MS in Computer Science, 2024)
 Tanay Punjabi (MS in Computer Science, 2023)   
 Wei Tang (MS in Computer Science, 2020)
 Justin Yu (Undergraduate/MS Researcher, 2023-2024)  
 
 ### Undergraduates 
 
+Wenbo Yu (Summer Intern from Beijing Forestry University, 2026)  
+Khushwanth Vudhya (Rutgers CSI SURF, Summer 2026)
+Tanishq Annavaram (Rutgers CSI SURF, Summer 2026)
+Lucy McManamon (University of Michigan, Summer 2026, DIMACS REU, going to the University of Sydney for PhD)   
+Eric He (Caltech, Undergraduate Researcher, 2024-2025)   
 Vibhu Iyer (Undergraduate Researcher, 2023-2024)   
 Marcus Gozon (University of Michigan, Summer 2023, DIMACS REU, going to MIT for PhD)   
 Andy Xu (Undergraduate Researcher, 2022-2023)    
