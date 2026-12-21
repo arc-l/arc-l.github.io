@@ -95,12 +95,12 @@ Dr. Yu also stayed briefly at the Coordinated Science Laboratory at the Universi
 [Soon-Jo Chung](http://www.eas.caltech.edu/people/sjchung) and [Petros G. Voulgaris](https://www.unr.edu/me/people/petros-voulgaris).
 He completed his undergraduate studies at the University of Science and Technology of China (USTC).
 
-Dr. Yu is a recipient of the NSF CAREER Award, the Amazon Research Award in Robotics, and the NVidia Academic grant.
+Dr. Yu is a recipient of the NSF CAREER Award, the Amazon Research Award in Robotics, and the NVIDIA Academic Grant.
 His Erd&#337;s number is at its limit of 2.   
 
 ## Prospective Students
 
-We always look to work with motivated prospective (undergraduate and graduate) students interested in fundamental and/or applied research in robotics, including volunteers during the summer. If you are interested, please send an email to jingjin.yu at cs.rutgers.edu with your resume/transcripts, and your research interests. 
+We always look to work with motivated prospective (undergraduate and graduate) students interested in fundamental and/or applied research in robotics. If you are interested, please email jingjin.yu at cs.rutgers.edu with your resume, transcripts, and your research interests. 
   
 ## Updates
 
