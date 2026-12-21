@@ -67,6 +67,7 @@ Xiyu Ke (MS in Electrical and Computer Engineering, 2025-)
 
 Zilian Yuan
 Dingding Shen (Fall Intern from USTC, 2026)  
+Hechen Zhang 
 
 ### Our Robotic Lab Members!
 
