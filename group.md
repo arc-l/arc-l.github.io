@@ -27,7 +27,7 @@
 <table border="0"  style="border: none!important;">
   <tr style="border: none!important;">
     <td style="border: none!important;">
-      {% include image.html url="/assets/images/duo.png" description="Duo Zhang, Ph.D. Candidate" linke="https://duozhangrobotics.github.io/" %}  
+      {% include image.html url="/assets/images/duo.png" description="Duo Zhang, Ph.D. Candidate" link="https://duozhangrobotics.github.io/" %}  
     </td>
     <td style="border: none!important;">
       {% include image.html url="/assets/images/junshan_huang.png" description="Junshan Huang, Ph.D. Student" link="https://junshanhuang.com/" %}
