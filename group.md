@@ -112,7 +112,7 @@ Justin Yu (Undergraduate/MS Researcher, 2023-2024)
 
 Wenbo Yu (Summer Intern from Beijing Forestry University, 2026) <br>
 Tanishq Annavaram (Rutgers CSI SURF, Summer 2026) <br>
-Sidney Wai<br>
+Sidney Wai (Rutgers, Undergraduate Researcher, 2026) <br>
 Lucy McManamon (University of Michigan, Summer 2026, DIMACS REU, going to the University of Sydney for PhD) <br>
 Tyler Hogan (Rutgers, Undergraduate Researcher, 2025-2026)   
 Eric He (Caltech, Undergraduate Researcher, 2024-2025)   
