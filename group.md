@@ -65,6 +65,13 @@ Xiyu Ke (MS in Electrical and Computer Engineering, 2025-)
 
 ### Undergraduates 
 
+Enze Yuan<br> 
+Zilin Yuan<br> 
+Haoran Du<br> 
+Ishaan Myrie<br> 
+Likhil Gudipati<br> 
+Kushwanth Sri Sai Vudhya ((Rutgers CSI SURF, Summer 2026))<br> 
+ChunHsiu Su<br>
 Sahil Meka <br>
 Zilian Yuan <br>
 Dingding Shen (Fall Intern from USTC, 2026)  <br>
@@ -104,8 +111,8 @@ Justin Yu (Undergraduate/MS Researcher, 2023-2024)
 ### Undergraduates 
 
 Wenbo Yu (Summer Intern from Beijing Forestry University, 2026) <br>
-Khushwanth Vudhya (Rutgers CSI SURF, Summer 2026) <br>
 Tanishq Annavaram (Rutgers CSI SURF, Summer 2026) <br>
+Sidney Wai<br>
 Lucy McManamon (University of Michigan, Summer 2026, DIMACS REU, going to the University of Sydney for PhD) <br>
 Tyler Hogan (Rutgers, Undergraduate Researcher, 2025-2026)   
 Eric He (Caltech, Undergraduate Researcher, 2024-2025)   
